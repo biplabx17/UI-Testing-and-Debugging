@@ -1,0 +1,14 @@
+
+{
+  "name": "responsive-design-implementation",
+  "version": "1.0.0",
+  "description": "Responsive website with UI testing and debugging",
+  "main": "script.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "vitest": "^3.2.4"
+  }
+}
